@@ -2,7 +2,7 @@
 
 A 4-hour food handler class in one HTML file, in English and Korean. It follows an inspector's route through a kitchen, from hand washing to dishwashing.
 
-**Open the training:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+**Open the training:** https://kimmybadger.github.io/FHT-4hrs/
 
 [한국어 안내](#한국어)
 
@@ -54,7 +54,7 @@ This is a training aid. It does not replace the regulation. Lines without a sect
 
 HTML 파일 하나로 만든 4시간 분량의 푸드 핸들러 교육 자료입니다. 영어와 한국어로 볼 수 있습니다. 손 씻기부터 식기 세척까지 점검관이 주방을 도는 순서를 따라갑니다.
 
-**교육 자료 열기:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+**교육 자료 열기:** https://kimmybadger.github.io/FHT-4hrs/
 
 ### 내용
 
